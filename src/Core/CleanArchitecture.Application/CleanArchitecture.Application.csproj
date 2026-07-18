@@ -1,0 +1,29 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <SuppressTfmSupportBuildWarnings>true</SuppressTfmSupportBuildWarnings>
+    <TargetFramework>net7.0</TargetFramework>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <PackageReference Include="FluentValidation" Version="11.5.2" />
+    <PackageReference Include="MediatR" Version="14.2.0" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <Folder Include="Abstractions/" />
+    <Folder Include="Behaviors/" />
+    <Folder Include="Features/CarFeatures/" />
+    <Folder Include="Features/CarFeatures/Commands/" />
+    <Folder Include="Features/CarFeatures/Commands/CreateCar/" />
+    <Folder Include="Features/CarFeatures/Queries/" />
+    <Folder Include="Services/" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="../CleanArchitecture.Domain/CleanArchitecture.Domain.csproj" />
+  </ItemGroup>
+
+</Project>
