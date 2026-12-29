@@ -5,3 +5,5 @@ obj/
 *.user
 *.lock
 appsettings.Development.json
+.env
+.DS_Store
